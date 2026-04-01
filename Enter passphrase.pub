@@ -1,0 +1,3 @@
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE7iNPRQlsRBU5tqrdpHRe+v9HKBbibtO1LvZJbafkHb professordanilorodriguez@gmail.com
+
+ssh-keygen -t ed25519 -C professordanilorodriguez@gmail.com
